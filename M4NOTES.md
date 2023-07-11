@@ -1,5 +1,5 @@
 _M4_Video_
-Gareth Solloway
+GS
 Indicators / Chart Settings
 ===========================
 
@@ -20,27 +20,27 @@ Moving Average
 - 50 MA
 - 200 MA
 
-20MA is avergage of previous
+20MA is the average of previous
  20 hours on hourly
  20 days on daily
- 20 weeks on weekly
+ 20 weeks on a weekly
  20 months on monthly
  
  If MA is far away -- it will revert to mean
- Check where they are in relation to current price
- Moving Average is Supply Line / Home base - 20/50
+ Check where they are in relation to the current price
+ The moving Average is Supply Line / Home base - 20/50
  If Supply Line is lost -- war is lost 
  
  Price Below MA = MA Line is Resistance
  Price Above MA = MA Line is Support
  Never use One Signal Important 
- Always look for 2 to 3 factors for thesis
+ Always look for 2 to 3 factors in the thesis
  80% Success 
  
  
- Daily = Swing trade in next week to month
- Weekly = borader view for next 6 months
- Month = borader view for next year or two
+ Daily = Swing trade in next week to a month
+ Weekly = broader view for the next 6 months
+ Month = broader view for next year or two
  
  
 Fibonachi Retracement
@@ -55,7 +55,7 @@ Fibonachi Retracement
  
 RSI
 ===== 
- -- must follow rule 
+ -- must follow the rule 
  
  - 7 trading days above 80
  - 14 trading days above 70
