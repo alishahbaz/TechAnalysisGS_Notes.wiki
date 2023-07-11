@@ -67,4 +67,5 @@ Put/Call Ratio
 ==============
 
 PUTS/CALLS ratio > 1.5 Bullish Extremely
+
 PUTS/CALLS ratio < 0.5 Bearish Extremely
