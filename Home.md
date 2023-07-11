@@ -6,7 +6,7 @@ Welcome to the TechAnalysisGS_Notes wiki!
 
 `M3_NOTES`
 
-`[M4_NOTES]`
+'M4_NOTES`
 
 `M5_NOTES`
 
