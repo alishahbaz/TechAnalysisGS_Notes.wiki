@@ -45,7 +45,7 @@ Moving Average
  
 Fibonachi Retracement
 =====================
- -- Important fib levels
+ Important fib levels
  
  - 23.6 
  - 38.2
@@ -55,7 +55,7 @@ Fibonachi Retracement
  
 RSI
 ===== 
- -- must follow the rule 
+ must follow the rule 
  
  - 7 trading days above 80
  - 14 trading days above 70
