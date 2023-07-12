@@ -14,6 +14,6 @@ Welcome to the TechAnalysisGS_Notes wiki!
 
 [Candlesticks/Formations/Pattrens](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module7)
 
-[RiskReward/Consolidation/10%Rule](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module8)
+[RiskReward / Consolidation / 10%Rule/ PositionsLeg](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module8)
 
 [Support/Resisatnce](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module9)
