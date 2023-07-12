@@ -8,7 +8,7 @@ Welcome to the TechAnalysisGS_Notes wiki!
 
 [Indicators / Chart Settings](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module4)
 
-`M5_NOTES`
+`[Charts/Trendlines/MA](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module5)`
 
 `M6_NOTES`
 
