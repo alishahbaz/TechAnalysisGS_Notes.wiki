@@ -1,5 +1,5 @@
 _M4_Video_
-GS
+
 Indicators / Chart Settings
 ===========================
 
