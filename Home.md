@@ -6,7 +6,7 @@ Welcome to the TechAnalysisGS_Notes wiki!
 
 `M3_NOTES`
 
-[Indicators / Chart Settings](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/M4NOTES)
+[Indicators / Chart Settings](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module4)
 
 `M5_NOTES`
 
