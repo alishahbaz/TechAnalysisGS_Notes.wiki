@@ -12,7 +12,7 @@ Welcome to the TechAnalysisGS_Notes wiki!
 
 [Support/Resisatnce](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module6)
 
-[Support/Resisatnce](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module7)
+[Candlesticks/Formations/Pattrens](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module7)
 
 [Support/Resisatnce](https://github.com/alishahbaz/TechAnalysisGS_Notes/wiki/Module8)
 
